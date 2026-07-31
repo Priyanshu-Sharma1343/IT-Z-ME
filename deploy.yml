@@ -1,0 +1,48 @@
+# Deploys the portfolio to GitHub Pages on every push to main.
+#
+# This is a deployment workflow, not a content-sync workflow: the Projects
+# section on the live site pulls from the GitHub REST API in the browser
+# (see app.js), so it updates itself on every page load without needing
+# this workflow to run. This file's only job is "push to main -> publish
+# the static files", which is what GitHub Actions is actually built for.
+#
+# One-time setup:
+#   Repo -> Settings -> Pages -> Build and deployment -> Source: GitHub Actions
+
+name: Deploy portfolio to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site as Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

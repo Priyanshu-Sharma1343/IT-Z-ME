@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyanshu Sharma — Web Developer</title>
+<meta name="description" content="Priyanshu Sharma — Aspiring web developer and Computer Science undergraduate. HTML, CSS, and a background leading video & event teams.">
+
+<!-- Fonts: display face used sparingly for headlines, Inter for body, JetBrains Mono for data/labels -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Sprocket rail: runs the full height of the page, a film-strip motif that mirrors
+     Priyanshu's editing background. Each section is labelled like a frame on a reel. -->
+<div class="sprocket-rail" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a href="#hero" class="brand">PS<span class="brand-dot">.</span></a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Say hello</a>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero" aria-labelledby="hero-heading">
+    <div class="hero-stage" id="heroStage">
+      <div class="hero-layer hero-frame" data-depth="0.15">
+        <div class="frame-corner tl"></div>
+        <div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div>
+        <div class="frame-corner br"></div>
+        <span class="frame-tag">REC ● 00:00:24:11</span>
+      </div>
+
+      <div class="hero-layer hero-card hero-card--code" data-depth="0.35">
+        <div class="card-dots"><span></span><span></span><span></span></div>
+        <pre class="code-snippet"><code>&lt;section class="hero"&gt;
+  &lt;h1&gt;Hi, I'm Priyanshu&lt;/h1&gt;
+&lt;/section&gt;</code></pre>
+      </div>
+
+      <div class="hero-layer hero-card hero-card--reel" data-depth="0.5">
+        <div class="reel-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34">
+            <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="3"/>
+            <circle cx="32" cy="14" r="6" fill="currentColor" opacity="0.85"/>
+            <circle cx="47" cy="41" r="6" fill="currentColor" opacity="0.85"/>
+            <circle cx="17" cy="41" r="6" fill="currentColor" opacity="0.85"/>
+            <circle cx="32" cy="32" r="4" fill="currentColor"/>
+          </svg>
+        </div>
+        <p>Cut, coded, shipped.</p>
+      </div>
+
+      <div class="hero-content hero-layer" data-depth="0.05">
+        <p class="eyebrow">Frame 00 — Opening shot</p>
+        <h1 id="hero-heading">
+          I build web pages the way<br>
+          I cut a reel — <span class="accent-text">frame by frame</span>,<br>
+          until it moves right.
+        </h1>
+        <p class="hero-sub">
+          Priyanshu Sharma. Computer Science undergraduate, HTML &amp; CSS developer in the making,
+          and the person event teams call when something has to ship by tonight.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See the work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section" aria-labelledby="about-heading">
+    <p class="frame-label">Frame 01 — About</p>
+    <div class="about-grid">
+      <h2 id="about-heading">
+        Two crafts, one instinct:<br> make it land on time, make it land clean.
+      </h2>
+      <div class="about-body">
+        <p>
+          I'm a B.Tech Computer Science student at Apex University, building a foundation in HTML5
+          and CSS3 — semantic markup, the box model, Flexbox layouts — while I figure out the rest
+          of the stack. Before code, I was already running production under pressure: as Head
+          Student Representative of the Student Welfare Wing, I led coverage for every major
+          university event, from Freshers to Ganesh Chaturthi, with a deadline that never moved.
+        </p>
+        <p>
+          That's the instinct I bring to development: coordinate the team, respect the deadline,
+          polish the last 10%. I also tutor Science, Social Studies, and Maths — explaining things
+          clearly is half of building things clearly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section" aria-labelledby="skills-heading">
+    <p class="frame-label">Frame 02 — Skills</p>
+    <h2 id="skills-heading">What's in the kit</h2>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- populated by app.js from SKILLS_DATA, with a static fallback below for no-JS -->
+      <noscript>
+        <div class="skill-card"><h3>HTML5 &amp; CSS3</h3><p>Semantic markup, responsive layouts, Flexbox.</p></div>
+        <div class="skill-card"><h3>Team &amp; Project Coordination</h3><p>Leading teams under real deadlines.</p></div>
+        <div class="skill-card"><h3>Canva · CapCut · VN</h3><p>Content design and video editing.</p></div>
+        <div class="skill-card"><h3>Microsoft Office (Certified)</h3><p>Docs, sheets, and presentations.</p></div>
+      </noscript>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section" aria-labelledby="experience-heading">
+    <p class="frame-label">Frame 03 — Experience</p>
+    <h2 id="experience-heading">The reel so far</h2>
+    <ol class="timeline" id="timelineList">
+      <!-- populated by app.js from EXPERIENCE_DATA -->
+    </ol>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <p class="frame-label">Frame 04 — Projects</p>
+    <div class="projects-heading-row">
+      <h2 id="projects-heading">Live from GitHub</h2>
+      <p class="projects-sub">
+        Pulled straight from
+        <a id="githubProfileLink" href="https://github.com/Priyanshu-Sharma1343" target="_blank" rel="noopener">github.com/Priyanshu-Sharma1343</a>
+        every time this page loads — new repos show up here with no extra deploy.
+      </p>
+    </div>
+
+    <div id="projectsStatus" class="projects-status" role="status" aria-live="polite">Loading repositories…</div>
+    <div id="projectsGrid" class="projects-grid" hidden></div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section--contact" aria-labelledby="contact-heading">
+    <p class="frame-label">Frame 05 — Contact</p>
+    <div class="contact-grid">
+      <div class="contact-intro">
+        <h2 id="contact-heading">Cut to the chase</h2>
+        <p>Have a project, an internship, or just a question about a section above? Send it over.</p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:Priyanshusharma1343@gmail.com">Priyanshusharma1343@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+917541841303">+91&nbsp;75418&nbsp;41303</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="LINKEDIN_URL_PLACEHOLDER" target="_blank" rel="noopener" id="linkedinLink">Connect on LinkedIn</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/Priyanshu-Sharma1343" target="_blank" rel="noopener">Priyanshu-Sharma1343</a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="contactSubmit">Send message</button>
+        <p class="form-note" id="formNote">
+          Opens your email app addressed to Priyanshusharma1343@gmail.com. To send messages
+          without leaving the page, see the EmailJS note in <code>app.js</code>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Designed &amp; built by Priyanshu Sharma. Frame counter resets, the reel doesn't.</p>
+  <a href="#hero">Back to top ↑</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
